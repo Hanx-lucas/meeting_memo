@@ -1,6 +1,6 @@
 ---
 name: industry-research-meeting-memo
-description: 根据中文会议或访谈转写、飞书妙记 TXT、MP3/M4A 录音和已有 DOCX 整理、修订、核校并交付 Word 会议纪要。适用于整理会议纪要、访谈 memo、按上传模板排版及核对纪要内容和数据。
+description: 整理行业研究会议纪要、专家访谈和公司调研记录，或对照转写校订已有 Word 纪要。把飞书妙记、会议转写或可读取的录音按讨论顺序整理成中文 DOCX，保留数字口径、预测条件与不同意见，支持自定义 Word 模板。Use for Chinese meeting minutes and expert interview notes.
 ---
 
 # 行研会议纪要
